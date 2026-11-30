@@ -3,11 +3,33 @@
 **************************/
 
 @font-face {
-  font-family: "Comic Relief";
-  src: url(../fonts/ComicRelief-Regular.woff2);
+  font-family: "kopfont";
+  src: url("../fonts/Hellshunx.otf") format("opentype");
   font-weight: 400;
   font-style: normal;
 }
+
+@font-face {
+  font-family: "titelfont";
+  src: url("../fonts/FamiljenGrotesk-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "broodfont";
+  src: url("../fonts/FamiljenGrotesk-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "quotefont";
+  src: url("../fonts/Bradley Hand Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
 
 /**************************
 * MARK: Custom properties
@@ -15,10 +37,40 @@
 
 html {
   color-scheme: light dark;
+
+  /* Brand kleuren */
+  --brand-Zwart: #211b19;
+  --brand-Wit: #ffffff;
+  --brand-offwhite: #f2f5e6;
+  --brand-stickyblue: #ceeced;
+  --brand-acentgreen: #406b3d;
+
+  /* Lemonade kleuren */
+  --lemonade-licht: #a0bdb0;
+  --lemonade-midden: #658b81;
+  --lemonade-donker: #245550;
+
+  /* Trying Times kleuren */
+  --trying-zwart: #090A0D;
+  --trying-groen: #3E4034;
+  --trying-donker: #262624;
+  --trying-midden: #736A58;
+  --trying-licht: #A6937C;
+
+  /* Witruimte */
+  --whitespace-s: 1rem;
+  --whitespace-m: 2rem;
+  --whitespace-l: 4rem;
+
+  /* Afgeronde hoeken */
+  --radius-s: .5rem;
+  --radius-m: 1rem;
+  --radius-l: 2rem;
 }
 
+
 /**************************
-* MARK: Algemene Styling
+* MARK: Algemene styling
 **************************/
 
 *,
@@ -27,35 +79,643 @@ html {
   box-sizing: border-box;
 }
 
-img {
-  max-width: 100%;
+body {
+  background-color: var(--brand-Zwart);
+  color: var(--brand-Wit);
+  font-family: "broodfont", sans-serif;
+  margin: 0;
 }
 
-body {
-  font-family: "Comic Relief", system-ui;
+h2 {
+  font-family: "titelfont", sans-serif;
+  font-weight: 700;
 }
+
+p {
+  font-family: "broodfont", sans-serif;
+  line-height: 1.5;
+  margin: 0 0 20px;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
 
 /**************************
 * MARK: Header
 **************************/
 
 header {
+  text-align: center;
+  color: var(--brand-Wit);
 }
 
-/**************************
-* MARK: Footer
-**************************/
-
-footer {
+header h1 {
+  font-family: "kopfont", serif;
+  font-size: 80px;
+  font-weight: 400;
 }
+
+
+/* Navigatie */
+
+header nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+header nav a {
+  display: block;
+
+  background-color: var(--brand-Wit);
+  color: var(--brand-Zwart);
+
+  padding: 12px 25px;
+  border-radius: 5px;
+
+  font-family: "titelfont", sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-decoration: none;
+
+  transition: background-color 0.3s, color 0.3s;
+}
+
+header nav a:hover {
+  background-color: var(--brand-acentgreen);
+  color: var(--brand-Wit);
+}
+
 
 /**************************
 * MARK: Main
 **************************/
 
 main {
+  margin: 0 auto;
+  padding: var(--whitespace-s);
 }
 
+
 /**************************
-* MARK: Section ...
+* MARK: Album grid
 **************************/
+
+.album-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 180px;
+}
+
+
+/**************************
+* MARK: Article
+**************************/
+
+article {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: 20px;
+
+  width: 100%;
+  max-width: 1300px;
+
+  margin: 0 auto;
+  padding: 20px;
+}
+
+article img,
+article video {
+  width: 100%;
+}
+
+
+/**************************
+* MARK: Dossier template
+**************************/
+
+/* Volledige dossiermap */
+
+.dossier {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 30px;
+
+  background-color: var(--brand-offwhite);
+  border-radius: var(--radius-m);
+
+  clip-path: polygon(0 0,
+      15% 0,
+      20% 25px,
+      100% 25px,
+      100% 100%,
+      0 100%);
+
+  max-width: 1300px;
+  padding: 40px;
+}
+
+
+/* Linkerkant van het dossier */
+
+.linkerkant1 {
+  display: grid;
+  align-content: start;
+  gap: 25px;
+}
+
+
+/* Sticky note met tekst */
+
+.tekstvak {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+
+  background-color: var(--dossier-tekstvak);
+  color: var(--dossier-tekstkleur);
+
+  width: 95%;
+  margin: 0 auto;
+  padding: 25px;
+
+  text-align: center;
+  transform: rotate(2.5deg);
+}
+
+.tekstvak h2 {
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.tekstvak p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+
+/* Quote en sfeerfoto */
+
+.quote-details {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+}
+
+
+/* Sticky note met quote */
+
+.quote {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  background-color: var(--dossier-quote);
+  color: var(--dossier-quotetekst);
+
+  font-family: "quotefont", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  text-align: center;
+
+  width: 100%;
+  padding: 20px;
+  margin: 0;
+
+  transform: rotate(-5deg);
+}
+
+
+/* Eerste sfeerfoto */
+
+.foto1 {
+  width: 100%;
+  max-width: 200px;
+
+  border: 6px solid white;
+  transform: rotate(9deg);
+}
+
+
+/* Rechterkant van het dossier */
+
+.rechterkant {
+  display: grid;
+  align-content: start;
+  gap: 20px;
+}
+
+
+/* Albumcover en kleurenpalet */
+
+.album-details {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 20px;
+
+  width: 90%;
+  margin: 0 auto;
+}
+
+.album-details img {
+  display: block;
+  width: 100%;
+}
+
+
+/* Videoclip */
+
+.rechterkant video {
+  display: block;
+  width: 85%;
+  height: auto;
+  margin: 0 auto;
+}
+
+
+/* Losse sfeerfoto's */
+
+.sfeerfotos {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 15px;
+}
+
+.sfeerfotos img {
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+
+  margin: 0 auto;
+  border: 6px solid white;
+}
+
+
+/* Rotatie van de foto's */
+
+.foto2 {
+  transform: rotate(-7deg);
+}
+
+.foto3 {
+  transform: rotate(6deg);
+}
+
+
+/**************************
+* MARK: Lemonade preset
+**************************/
+
+.lemonade {
+  --dossier-tekstvak: var(--lemonade-licht);
+  --dossier-tekstkleur: var(--brand-Zwart);
+
+  --dossier-quote: var(--lemonade-midden);
+  --dossier-quotetekst: var(--brand-offwhite);
+
+  --dossier-button: var(--lemonade-donker);
+  --dossier-button-hover: var(--brand-acentgreen);
+}
+
+
+/**************************
+* MARK: Trying Times preset
+**************************/
+
+.trying-times {
+  --dossier-tekstvak: var(--trying-groen);
+  --dossier-tekstkleur: var(--brand-Wit);
+
+  --dossier-quote: var(--trying-licht);
+  --dossier-quotetekst: var(--trying-zwart);
+
+  --dossier-button: var(--trying-donker);
+  --dossier-button-hover: var(--trying-midden);
+}
+
+
+/**************************
+* MARK: About the website
+**************************/
+
+.about {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: 40px;
+
+  width: 100%;
+  max-width: 1300px;
+
+  margin: 0 auto;
+  padding: 30px;
+}
+
+
+/* Linkerkant met afbeelding */
+
+.linkerkant2 img {
+  width: 100%;
+}
+
+
+/* Rechterkant met tekst */
+
+.rechterkant2 {
+  position: relative;
+  isolation: isolate;
+
+  background-color: transparent;
+  color: var(--brand-Zwart);
+
+  padding: 50px;
+  text-align: center;
+
+  transform: rotate(-5deg);
+}
+
+.rechterkant2 h2 {
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+
+/* Achterste sticky note */
+
+.rechterkant2::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-color: var(--brand-acentgreen);
+
+  transform: rotate(8deg);
+  z-index: -2;
+}
+
+
+/* Voorste sticky note */
+
+.rechterkant2::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-color: var(--brand-stickyblue);
+
+  z-index: -1;
+}
+
+
+/**************************
+* MARK: Album navigatie
+**************************/
+
+/* Titel */
+
+.album-titel {
+  font-family: "kopfont", sans-serif;
+  font-weight: 400;
+  font-size: 100px;
+  text-align: center;
+
+  color: var(--brand-Wit);
+
+  margin: 40px 0;
+  padding-top: 20px;
+}
+
+
+/* Navigatielijst */
+
+.album-navigatie ul {
+  display: grid;
+  gap: 10px;
+
+  list-style: none;
+  padding: 0;
+}
+
+
+/* Dossierbalken */
+
+.album-navigatie a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-color: var(--brand-offwhite);
+  color: var(--brand-Zwart);
+
+  width: 80%;
+  height: 90px;
+
+  margin: 0 auto;
+  padding-top: 18px;
+
+  font-family: "titelfont", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+
+  text-align: center;
+  text-transform: uppercase;
+  text-decoration: none;
+
+  clip-path: polygon(0 0,
+      15% 0,
+      20% 20%,
+      100% 20%,
+      100% 100%,
+      0 100%);
+
+  transition: background-color 0.3s;
+}
+
+
+/* Hover: Folklore */
+
+.album-navigatie li:nth-child(1) a:hover {
+  background-color: #a4a99c;
+}
+
+
+/* Hover: Lux */
+
+.album-navigatie li:nth-child(2) a:hover {
+  background-color: #d9c9ae;
+}
+
+
+/* Hover: Melodrama */
+
+.album-navigatie li:nth-child(3) a:hover {
+  background-color: #7589bd;
+}
+
+
+/* Hover: Bangerz */
+
+.album-navigatie li:nth-child(4) a:hover {
+  background-color: #ed9fbd;
+}
+
+
+/**************************
+* MARK: Behind the scenes
+**************************/
+
+.behind-the-scenes {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: 40px;
+
+  width: 100%;
+  max-width: 1300px;
+
+  margin: 0 auto;
+  padding: 30px;
+}
+
+
+/* Linkerkant met tekst */
+
+.bts-tekst {
+  position: relative;
+  isolation: isolate;
+
+  color: var(--brand-Wit);
+
+  padding: 50px;
+  text-align: center;
+
+  transform: rotate(5deg);
+}
+
+.bts-tekst h2 {
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+
+/* Achterste blauwe sticky note */
+
+.bts-tekst::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-color: var(--brand-stickyblue);
+
+  transform: rotate(-8deg);
+  z-index: -2;
+}
+
+
+/* Voorste groene sticky note */
+
+.bts-tekst::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-color: var(--brand-acentgreen);
+
+  z-index: -1;
+}
+
+
+/* Rechterkant met video */
+
+.bts-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  padding-left: 20%;
+}
+
+
+/**************************
+* MARK: Buttons
+**************************/
+
+button {
+  background-color: var(--lemonade-donker);
+  color: var(--brand-Wit);
+
+  font-family: "titelfont", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+
+  border: none;
+  border-radius: var(--radius-s);
+
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+
+/* Button per dossier */
+
+.dossier button {
+  background-color: var(--dossier-button);
+  transition: background-color 0.3s;
+}
+
+.dossier button:hover {
+  background-color: var(--dossier-button-hover);
+}
+
+
+/**************************
+* MARK: Responsive
+**************************/
+
+@media (width > 40em) {
+
+  .album-grid {
+    gap: 250px;
+  }
+
+  .dossier {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    padding: 60px;
+  }
+
+  .about {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .behind-the-scenes {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+}
+
+
+/**************************
+* MARK: Footer
+**************************/
+
+footer {
+  padding: 20px;
+  text-align: center;
+}

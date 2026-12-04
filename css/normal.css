@@ -45,6 +45,15 @@ html {
   --brand-accent-1: #ceeced;
   --brand-accent-2: #406b3d;
 
+  @media (prefers-color-scheme: light) {
+    --brand-primary: #ffffff;
+    --brand-secondary: #211b19;
+    --brand-neutral: #1a1a1a;
+    --brand-accent-1: #ceeced;
+    --brand-accent-2: #406b3d;
+  }
+
+
   /* Lemonade kleuren */
   --lemonade-primary: #a0bdb0;
   --lemonade-secondary: #658b81;
@@ -269,7 +278,7 @@ article video {
 
 .quote-details {
   display: grid;
-  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   align-items: center;
   gap: 10px;
 }
@@ -323,7 +332,7 @@ article video {
 
 .album-details {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   align-items: center;
   gap: 20px;
 
@@ -351,7 +360,7 @@ article video {
 
 .sfeerfotos {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   align-items: center;
   gap: 15px;
 }
@@ -390,6 +399,9 @@ article video {
   --dossier-button: var(--lemonade-accent);
   --dossier-button-hover: var(--brand-accent-1);
 }
+
+
+
 
 
 /**************************
@@ -658,8 +670,8 @@ article video {
 **************************/
 
 button {
-  background-color: var(--lemonade-donker);
-  color: var(--brand-Wit);
+  background-color: var(--lemonade-accent);
+  color: var(--brand-secondary);
 
   font-family: "titelfont", sans-serif;
   font-weight: 700;
@@ -689,11 +701,7 @@ button {
 * MARK: Responsive
 **************************/
 
-@media (width > 40em) {
-
-  .album-grid {
-    gap: 250px;
-  }
+@media (width > 48em) {
 
   .dossier {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -708,8 +716,19 @@ button {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   }
 
-}
+  .quote-details {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  }
 
+  .album-details {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .sfeerfotos {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+}
 
 /**************************
 * MARK: Footer

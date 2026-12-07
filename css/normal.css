@@ -40,13 +40,13 @@ html {
 
   /* Brand kleuren */
   --brand-primary: #211b19;
-  --brand-secondary: #ffffff;
+  --brand-secondary: #f9f0ea;
   --brand-neutral: #f2f5e6;
   --brand-accent-1: #ceeced;
   --brand-accent-2: #406b3d;
 
   @media (prefers-color-scheme: light) {
-    --brand-primary: #ffffff;
+    --brand-primary: #f9f0ea;
     --brand-secondary: #211b19;
     --brand-neutral: #1a1a1a;
     --brand-accent-1: #ceeced;
@@ -452,7 +452,7 @@ article video {
   isolation: isolate;
 
   background-color: transparent;
-  color: var(--brand-primary);
+  color: var(--brand-secondary);
 
   padding: 50px;
   text-align: center;

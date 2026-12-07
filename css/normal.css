@@ -307,14 +307,13 @@ article video {
   transform: rotate(-5deg);
 }
 
-
 /* Eerste sfeerfoto */
 
 .foto1 {
   width: 100%;
   max-width: 200px;
 
-  border: 6px solid var(--brand-secondary);
+  border: 6px solid var(--brand-primary);
   transform: rotate(9deg);
 }
 
@@ -371,7 +370,7 @@ article video {
   height: auto;
 
   margin: 0 auto;
-  border: 6px solid var(--brand-secondary);
+  border: 6px solid var(--brand-primary);
 }
 
 
@@ -385,6 +384,13 @@ article video {
   transform: rotate(6deg);
 }
 
+figcaption {
+  font-family: "broodfont", sans-serif;
+  font-size: 14px;
+  text-align: center;
+  margin-top: 5px;
+  color: var(--brand-primary);
+}
 
 /**************************
 * MARK: Lemonade preset

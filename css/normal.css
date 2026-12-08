@@ -342,6 +342,8 @@ article video {
 .album-details img {
   display: block;
   width: 100%;
+  border: 6px solid var(--brand-primary);
+  border-bottom: 30px solid var(--brand-primary);
 }
 
 

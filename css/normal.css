@@ -179,7 +179,7 @@ main {
 .album-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: var(--whitespace-l);
+  gap: var(--whitespace-m);
 }
 
 
@@ -239,7 +239,7 @@ article video {
 .linkerkant1 {
   display: grid;
   align-content: start;
-  gap: 25px;
+  gap: 40px;
 }
 
 
@@ -250,14 +250,14 @@ article video {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  gap: 10px;
+  gap: 15px;
 
   background-color: var(--dossier-tekstvak);
   color: var(--dossier-tekstkleur);
 
   width: 95%;
   margin: 0 auto;
-  padding: 25px;
+  padding: 30px;
 
   text-align: center;
   transform: rotate(2.5deg);
@@ -270,7 +270,7 @@ article video {
 
 .tekstvak p {
   margin: 0;
-  line-height: 1.4;
+  line-height: 1.6;
 }
 
 
@@ -323,7 +323,7 @@ article video {
 .rechterkant {
   display: grid;
   align-content: start;
-  gap: 20px;
+  gap: 35px;
 }
 
 
@@ -403,7 +403,7 @@ figcaption {
   --dossier-tekstkleur: var(--brand-primary);
 
   --dossier-quote: var(--lemonade-secondary);
-  --dossier-quotetekst: var(--brand-neutral);
+  --dossier-quotetekst: var(--brand-primary);
   --dossier-button: var(--lemonade-accent);
   --dossier-button-hover: var(--brand-accent-1);
 }
@@ -418,10 +418,10 @@ figcaption {
 
 .trying-times {
   --dossier-tekstvak: var(--trying-accent-1);
-  --dossier-tekstkleur: var(--brand-primary);
+  --dossier-tekstkleur: var(--brand-secondary);
 
   --dossier-quote: var(--trying-accent-2);
-  --dossier-quotetekst: var(--trying-primary);
+  --dossier-quotetekst: var(--trying-secondary);
 
   --dossier-button: var(--trying-neutral);
   --dossier-button-hover: var(--trying-accent-1);

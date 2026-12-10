@@ -567,12 +567,24 @@ figcaption {
   transition: background-color 0.3s;
 }
 
+.album-navigatie h2 {
+  font-family: "kopfont", sans-serif;
+  font-weight: 400;
+  font-size: 100px;
+  text-align: center;
+
+  color: var(--brand-secondary);
+
+  margin: 40px 0;
+  padding-top: 20px;
+}
 
 /* Hover: Folklore */
 
 .album-navigatie li:nth-child(1) a:hover {
   background-color: #a4a99c;
 }
+
 
 
 /* Hover: Lux */

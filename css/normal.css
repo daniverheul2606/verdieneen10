@@ -743,6 +743,96 @@ button {
 **************************/
 
 footer {
-  padding: 20px;
+  padding: 80px 30px;
   text-align: center;
+}
+
+footer form {
+  position: relative;
+  isolation: isolate;
+
+  display: grid;
+  gap: 15px;
+
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 40px;
+
+  color: #f9f0ea;
+  ;
+  transform: rotate(-2deg);
+}
+
+footer form::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-color: var(--brand-accent-2);
+
+  clip-path: polygon(0 0,
+      15% 0,
+      20% 25px,
+      100% 25px,
+      100% 100%,
+      0 100%);
+
+  transform: rotate(7deg);
+  z-index: -2;
+}
+
+footer form::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-color: #211b19;
+  z-index: -1;
+}
+
+footer form h2 {
+  font-family: "titelfont", sans-serif;
+  font-size: 32px;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+footer form p {
+  margin: 0 0 15px;
+  line-height: 1.5;
+}
+
+footer form input,
+footer form textarea {
+  width: 100%;
+  padding: 12px;
+
+  background-color: white;
+  color: #211b19;
+
+  border: none;
+  border-radius: var(--radius-s);
+
+  font-family: "broodfont", sans-serif;
+  font-size: 16px;
+}
+
+footer form label {
+  text-align: left;
+}
+
+footer form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+footer form button {
+  background-color: var(--brand-accent-2);
+  color: white;
+  padding: 15px;
+}
+
+footer form button:hover {
+  background-color: var(--lemonade-accent);
 }

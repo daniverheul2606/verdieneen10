@@ -35,6 +35,7 @@
   src: url("../fonts/SeraphsVF.woff") format("woff");
   font-weight: 100 900;
   font-style: normal;
+  font-stretch: 50% 200%;
 }
 
 /**************************
@@ -879,7 +880,27 @@ footer form button:hover {
   font-size: 20px;
   text-align: center;
   font-family: "variablefont", sans-serif;
+  color: var(--brand-primary);
 
+}
+
+.lyrics-background {
+  background-color: var(--brand-secondary);
+
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+
+  padding: 100px 40px;
+  border-radius: var(--radius-m);
+  text-align: center;
+
+  clip-path: polygon(0 0,
+      15% 0,
+      20% 25px,
+      100% 25px,
+      100% 100%,
+      0 100%);
 }
 
 .groot {
@@ -899,9 +920,19 @@ footer form button:hover {
 }
 
 .uitgerekt {
-  font-stretch: 150%;
+  letter-spacing: 5px;
 }
 
 .smaller {
-  font-stretch: 50%;
+  letter-spacing: -1px;
+}
+
+.breed {
+  display: inline-block;
+  transform: scaleX(1.5);
+  margin-inline: 0.4em;
+}
+
+.hoofdletters {
+  text-transform: uppercase;
 }

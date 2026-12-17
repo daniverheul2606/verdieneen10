@@ -30,6 +30,12 @@
   font-style: normal;
 }
 
+@font-face {
+  font-family: "variablefont";
+  src: url("../fonts/SeraphsVF.woff") format("woff");
+  font-weight: 100 900;
+  font-style: normal;
+}
 
 /**************************
 * MARK: Custom properties
@@ -847,4 +853,55 @@ footer form button {
 
 footer form button:hover {
   background-color: var(--lemonade-accent);
+}
+
+/**************************
+* MARK: Lyrics pagina
+**************************/
+
+.lyrics-pagina main {
+  padding: var(--whitespace-m);
+}
+
+.lyrics-pagina main h2 {
+  font-family: "kopfont", sans-serif;
+  font-weight: 400;
+  font-size: 100px;
+  text-align: center;
+
+  color: var(--brand-secondary);
+
+  margin: 40px 0;
+  padding-top: 20px;
+}
+
+.lyrics-pagina main p {
+  font-size: 20px;
+  text-align: center;
+  font-family: "variablefont", sans-serif;
+
+}
+
+.groot {
+  font-size: 40px;
+}
+
+.klein {
+  font-size: 12px;
+}
+
+.zwaar {
+  font-weight: 900;
+}
+
+.licht {
+  font-weight: 100;
+}
+
+.uitgerekt {
+  font-stretch: 150%;
+}
+
+.smaller {
+  font-stretch: 50%;
 }

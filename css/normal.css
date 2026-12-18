@@ -408,13 +408,27 @@ figcaption {
 **************************/
 
 .lemonade {
-  --dossier-tekstvak: var(--lemonade-primary);
-  --dossier-tekstkleur: var(--brand-secondary);
+  --dossier-tekstvak: #29483f;
+  --dossier-tekstkleur: #f9f0ea;
 
-  --dossier-quote: var(--lemonade-secondary);
-  --dossier-quotetekst: var(--brand-primary);
-  --dossier-button: var(--lemonade-accent);
-  --dossier-button-hover: var(--brand-accent-1);
+  --dossier-quote: #3c6055;
+  --dossier-quotetekst: #f9f0ea;
+
+  --dossier-button: #a0bdb0;
+  --dossier-button-hover: #ceeced;
+  --dossier-button-tekst: #101f1b;
+
+  @media (prefers-color-scheme: light) {
+    --dossier-tekstvak: #a0bdb0;
+    --dossier-tekstkleur: #101f1b;
+
+    --dossier-quote: #658b81;
+    --dossier-quotetekst: #101f1b;
+
+    --dossier-button: #245550;
+    --dossier-button-hover: #183e39;
+    --dossier-button-tekst: #f9f0ea;
+  }
 }
 
 
@@ -426,14 +440,27 @@ figcaption {
 **************************/
 
 .trying-times {
-  --dossier-tekstvak: var(--trying-accent-1);
-  --dossier-tekstkleur: var(--brand-secondary);
+  --dossier-tekstvak: #3e4034;
+  --dossier-tekstkleur: #f9f0ea;
 
-  --dossier-quote: var(--trying-accent-2);
-  --dossier-quotetekst: var(--trying-secondary);
+  --dossier-quote: #514b3e;
+  --dossier-quotetekst: #f9f0ea;
 
-  --dossier-button: var(--trying-neutral);
-  --dossier-button-hover: var(--trying-accent-1);
+  --dossier-button: #a6937c;
+  --dossier-button-hover: #d4c7b5;
+  --dossier-button-tekst: #090a0d;
+
+  @media (prefers-color-scheme: light) {
+    --dossier-tekstvak: #d4c7b5;
+    --dossier-tekstkleur: #262624;
+
+    --dossier-quote: #a6937c;
+    --dossier-quotetekst: #211b19;
+
+    --dossier-button: #3e4034;
+    --dossier-button-hover: #262624;
+    --dossier-button-tekst: #f9f0ea;
+  }
 }
 
 
@@ -718,6 +745,7 @@ button {
 
 .dossier button {
   background-color: var(--dossier-button);
+  color: var(--dossier-button-tekst);
   transition: background-color 0.3s;
 }
 

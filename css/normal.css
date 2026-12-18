@@ -879,7 +879,7 @@ footer form button:hover {
 .lyrics-pagina main p {
   font-size: 20px;
   text-align: center;
-  font-family: "variablefont", sans-serif;
+  font-family: "variablefont";
   color: var(--brand-primary);
 
 }

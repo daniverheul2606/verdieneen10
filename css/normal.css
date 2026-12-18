@@ -308,7 +308,7 @@ article video {
   text-align: center;
 
   width: 100%;
-  padding: 20px;
+  padding: 40px;
   margin: 0;
 
   transform: rotate(-5deg);
@@ -320,7 +320,7 @@ article video {
   width: 100%;
   max-width: 200px;
 
-  border: 6px solid var(--brand-primary);
+  border: 6px solid var(--brand-secondary);
   transform: rotate(9deg);
 }
 
@@ -407,7 +407,7 @@ figcaption {
 
 .lemonade {
   --dossier-tekstvak: var(--lemonade-primary);
-  --dossier-tekstkleur: var(--brand-primary);
+  --dossier-tekstkleur: var(--brand-secondary);
 
   --dossier-quote: var(--lemonade-secondary);
   --dossier-quotetekst: var(--brand-primary);

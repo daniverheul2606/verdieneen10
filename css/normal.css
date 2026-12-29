@@ -979,18 +979,18 @@ footer form button:hover {
 /* MARK: Hero carousel */
 
 .brat {
-  background-color: #91c526;
-  color: #211b19;
+  --hero-achtergrond: #91c526;
+  --hero-tekstkleur: #211b19;
 }
 
 .motomami {
-  background-color: #e52329;
-  color: #f9f0ea;
+  --hero-achtergrond: #e52329;
+  --hero-tekstkleur: #f9f0ea;
 }
 
 .solange {
-  background-color: #738994;
-  color: #f9f0ea;
+  --hero-achtergrond: #738994;
+  --hero-tekstkleur: #f9f0ea;
 }
 
 .hero-slides {
@@ -1009,6 +1009,52 @@ footer form button:hover {
   min-height: 350px;
   padding: 40px;
   box-sizing: border-box;
-
   scroll-snap-align: start;
+
+  background-color: var(--hero-achtergrond);
+  color: var(--hero-tekstkleur);
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 20px;
+}
+
+.hero-slide h2 {
+  font-family: "hoofdfont", sans-serif;
+  font-weight: 400;
+  font-size: 50px;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.hero-beeld {
+  margin: 0;
+}
+
+.hero-beeld img {
+  display: block;
+  width: 100%;
+}
+
+.hero-tekst p {
+  font-size: 18px;
+  line-height: 1.5;
+  max-width: 500px;
+}
+
+@media (width <=48em) {
+  .hero-slide {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hero-beeld {
+  margin: 0 auto;
+  width: 85%;
+  max-width: 450px;
 }

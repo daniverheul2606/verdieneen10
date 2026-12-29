@@ -96,6 +96,11 @@ html {
 }
 
 body {
+  background-image:
+    linear-gradient(color-mix(in srgb, var(--brand-secondary) 14%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--brand-secondary) 14%, transparent) 1px, transparent 1px);
+  background-size: 60px 60px;
+
   background-color: var(--brand-primary);
   color: var(--brand-secondary);
   font-family: "broodfont", sans-serif;
@@ -273,8 +278,12 @@ article video {
 }
 
 .tekstvak h2 {
-  text-transform: uppercase;
+
+  font-family: kopfont, sans-serif;
   margin: 0;
+  font-size: 45px;
+  opacity: 0.95;
+
 }
 
 .tekstvak p {

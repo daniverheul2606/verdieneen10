@@ -975,3 +975,29 @@ footer form button:hover {
 .hoofdletters {
   text-transform: uppercase;
 }
+
+/* MARK: Hero carousel */
+
+.brat {
+  background-color: #91c526;
+  color: #211b19;
+}
+
+.motomami {
+  background-color: #e52329;
+  color: #f9f0ea;
+}
+
+.solange {
+  background-color: #738994;
+  color: #f9f0ea;
+}
+
+.hero-slides {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}

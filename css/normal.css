@@ -1007,33 +1007,47 @@ footer form button:hover {
 .hero-slide {
   flex: 0 0 100%;
   min-height: 350px;
-  padding: 40px;
+  padding: 40px 12%;
+  padding-bottom: 60px;
   box-sizing: border-box;
   scroll-snap-align: start;
 
   background-color: var(--hero-achtergrond);
   color: var(--hero-tekstkleur);
 
+  min-width: 0;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   align-items: center;
-  gap: 50px;
-
-  display: grid;
-  grid-template-columns: 1fr 1.5fr;
   gap: 20px;
 }
 
+.hero-carousel {
+  min-width: 0;
+  width: 100%;
+  position: relative;
+}
+
 .hero-slide h2 {
-  font-family: "hoofdfont", sans-serif;
+  font-family: "kopfont", sans-serif;
   font-weight: 400;
-  font-size: 50px;
-  margin: 0;
-  text-transform: uppercase;
+  font-size: 70px;
+  margin: 0 0 25px;
+
+}
+
+.hero-tekst p {
+  font-size: 18px;
+  line-height: 1.7;
+  max-width: 500px;
+  font-family: titelfont, sans-serif;
 }
 
 .hero-beeld {
-  margin: 0;
+  margin: 0 auto;
+  width: 200px;
+  max-width: 100%;
+  position: relative;
 }
 
 .hero-beeld img {
@@ -1069,4 +1083,83 @@ footer form button:hover {
   border: 8px solid #f9f0ea;
   border-bottom: 30px solid #f9f0ea;
   transform: rotate(12deg);
+}
+
+.hero-doodle {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+
+  background-color: var(--hero-tekstkleur);
+
+  mask-size: contain;
+  mask-repeat: no-repeat;
+  mask-position: center;
+}
+
+.brat .doodle-1 {
+  mask-image: url("../hero/brat.il1.png");
+}
+
+.brat .doodle-2 {
+  mask-image: url("../hero/brat.il2.png");
+}
+
+.doodle-1 {
+  width: 280px;
+  height: 280px;
+  top: -5%;
+  left: -40%;
+  transform: rotate(-10deg);
+}
+
+.doodle-2 {
+  width: 280px;
+  height: 280px;
+  bottom: -5%;
+  left: -40%;
+  transform: rotate(10deg);
+}
+
+.hero-navigatie {
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  right: 0;
+
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.hero-navigatie a {
+  display: block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #f9f0ea;
+  border: 1px solid #211b19;
+  transition: transform 0.3s;
+}
+
+.hero-navigatie a:hover {
+  transform: scale(1.3);
+}
+
+.hero-navigatie a:hover {
+  opacity: 0.5;
+}
+
+.hero-navigatie a:first-child {
+  background-color: #211b19;
+}
+
+.hero-carousel:has(.hero-slide:target) .hero-navigatie a {
+  background-color: #f9f0ea;
+}
+
+.hero-carousel:has(#slide-1:target) a[href="#slide-1"],
+.hero-carousel:has(#slide-2:target) a[href="#slide-2"],
+.hero-carousel:has(#slide-3:target) a[href="#slide-3"] {
+  background-color: #211b19;
 }

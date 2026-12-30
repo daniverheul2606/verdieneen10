@@ -96,11 +96,6 @@ html {
 }
 
 body {
-  background-image:
-    linear-gradient(color-mix(in srgb, var(--brand-secondary) 14%, transparent) 1px, transparent 1px),
-    linear-gradient(90deg, color-mix(in srgb, var(--brand-secondary) 14%, transparent) 1px, transparent 1px);
-  background-size: 60px 60px;
-
   background-color: var(--brand-primary);
   color: var(--brand-secondary);
   font-family: "broodfont", sans-serif;

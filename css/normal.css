@@ -323,10 +323,6 @@ article video {
 /* Eerste sfeerfoto */
 
 .foto1 {
-  width: 100%;
-  max-width: 200px;
-
-  border: 6px solid var(--brand-secondary);
   transform: rotate(9deg);
 }
 
@@ -379,13 +375,41 @@ article video {
   gap: 15px;
 }
 
-.sfeerfotos img {
+.polaroid {
+  background-color: #f9f0ea;
+  color: #211b19;
+
   width: 100%;
   max-width: 200px;
-  height: auto;
 
+  padding: 8px;
+  padding-bottom: 15px;
   margin: 0 auto;
-  border: 6px solid var(--brand-primary);
+
+  box-shadow: 3px 4px 8px rgba(0, 0, 0, 0.2);
+
+  position: relative;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.polaroid:hover {
+  transform: rotate(0deg) scale(1.15);
+  box-shadow: 5px 10px 20px rgba(0, 0, 0, 0.3);
+  z-index: 10;
+}
+
+.polaroid img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.polaroid figcaption {
+  font-family: "quotefont", sans-serif;
+  font-size: 13px;
+  color: #211b19;
+  text-align: center;
+  margin-top: 10px;
 }
 
 
@@ -701,6 +725,9 @@ figcaption {
   z-index: -2;
 }
 
+.album-details .polaroid {
+  max-width: 250px;
+}
 
 /* Voorste groene sticky note */
 

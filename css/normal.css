@@ -993,6 +993,21 @@ footer form button:hover {
   --hero-tekstkleur: #f9f0ea;
 }
 
+.bar-scene {
+  --hero-achtergrond: #a63838;
+  --hero-tekstkleur: #f9f0ea;
+}
+
+.doechii {
+  --hero-achtergrond: #263219;
+  --hero-tekstkleur: #f9f0ea;
+}
+
+.preachers-daughter {
+  --hero-achtergrond: #281f14;
+  --hero-tekstkleur: #f9f0ea;
+}
+
 .hero-slides {
   display: flex;
   list-style: none;
@@ -1026,6 +1041,14 @@ footer form button:hover {
   min-width: 0;
   width: 100%;
   position: relative;
+
+  clip-path: polygon(0 0,
+      15% 0,
+      20% 25px,
+      100% 25px,
+      100% 100%,
+      0 100%);
+  border-radius: var(--radius-m);
 }
 
 .hero-slide h2 {
@@ -1160,6 +1183,59 @@ footer form button:hover {
 
 .hero-carousel:has(#slide-1:target) a[href="#slide-1"],
 .hero-carousel:has(#slide-2:target) a[href="#slide-2"],
-.hero-carousel:has(#slide-3:target) a[href="#slide-3"] {
+.hero-carousel:has(#slide-3:target) a[href="#slide-3"],
+.hero-carousel:has(#slide-4:target) a[href="#slide-4"],
+.hero-carousel:has(#slide-5:target) a[href="#slide-5"],
+.hero-carousel:has(#slide-6:target) a[href="#slide-6"] {
   background-color: #211b19;
+}
+
+/* MOTOMAMI */
+
+.motomami .doodle-1 {
+  mask-image: url("../hero/m.il1.png");
+}
+
+.motomami .doodle-2 {
+  mask-image: url("../hero/m.il2.png");
+}
+
+/* Solange */
+
+.solange .doodle-1 {
+  mask-image: url("../hero/asat.il1.png");
+}
+
+.solange .doodle-2 {
+  mask-image: url("../hero/asat.il2.png");
+}
+
+/* Zach Bryan */
+
+.bar-scene .doodle-1 {
+  mask-image: url("../hero/gabs.il1.png");
+}
+
+.bar-scene .doodle-2 {
+  mask-image: url("../hero/gabs.il2.png");
+}
+
+/* Doechii */
+
+.doechii .doodle-1 {
+  mask-image: url("../hero/abnh.il1.png");
+}
+
+.doechii .doodle-2 {
+  mask-image: url("../hero/abnh.il2.png");
+}
+
+/* Ethel Cain */
+
+.preachers-daughter .doodle-1 {
+  mask-image: url("../hero/pd.il1.png");
+}
+
+.preachers-daughter .doodle-2 {
+  mask-image: url("../hero/pd.il2.png");
 }

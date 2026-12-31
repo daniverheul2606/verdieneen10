@@ -1306,3 +1306,59 @@ footer form button:hover {
 .preachers-daughter .doodle-2 {
   mask-image: url("../hero/pd.il2.png");
 }
+
+.release-stempel {
+  width: fit-content;
+  margin: 0 auto;
+  padding: 10px 20px;
+
+  color: #b65b50;
+  border: 5px double currentColor;
+  border-radius: 3px;
+
+  text-align: center;
+  font-family: monospace;
+  text-transform: uppercase;
+
+  transform: rotate(-7deg);
+  opacity: 0.85;
+}
+
+.release-stempel {
+  position: absolute;
+  bottom: 50px;
+  left: 60px;
+
+  width: fit-content;
+  margin: 0;
+  padding: 10px 20px;
+
+  color: var(--brand-primary);
+  border: 5px double currentColor;
+  border-radius: 3px;
+
+  text-align: center;
+  font-family: monospace;
+  text-transform: uppercase;
+
+  transform: rotate(-7deg);
+  opacity: 0.85;
+}
+
+.release-stempel p {
+  font-family: monospace;
+  font-size: 12px;
+  letter-spacing: 2px;
+
+  color: var(--brand-primary);
+
+  margin: 0 0 5px;
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 5px;
+}
+
+.release-stempel time {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--brand-primary);
+}
